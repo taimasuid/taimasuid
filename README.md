@@ -35,4 +35,4 @@ and save what you love to Spotify or Apple Music.
 
 ### Outside the Office
 
-I love film photography & sneaker shopping
+film photography & sneaker shopping
