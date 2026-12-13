@@ -33,6 +33,6 @@ and save what you love to Spotify or Apple Music.
 
 ---
 
-### Beyond the screen
+### Outside the Office
 
-35mm film, good music & sneaker shopping.
+I love film photography & sneaker shopping
