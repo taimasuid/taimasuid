@@ -11,20 +11,13 @@ A little code, a little design, a lot of curiosity.
 
 ### Currently building
 
-**01 / [SPYN Studio](https://studio.shopspyn.com)**
+[SPYN Studio](https://studio.shopspyn.com)**
 
 A virtual record room for music lovers. Create virtual vinyls, 
 dig through the crates, discover new music, share records, 
 and save what you love to Spotify or Apple Music.
 
 `Next.js` `TypeScript` `Spotify API` `Apple Music API`
-
-**02 / [SPYN](https://shopspyn.com)**
-
-Making music tangible through personalized vinyl records. 
-Bringing digital experiences into the physical world.
-
-`E-commerce` `Product Design` `Creative Technology`
 
 ---
 
