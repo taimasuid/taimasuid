@@ -1,24 +1,38 @@
-# Taima Suid
 
-Developer + Founder
+# Hi, I'm Taima.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/taima-suid-7b534ab9)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:taimasuid@gmail.com)
-[![Spyn Studio](https://img.shields.io/badge/Spyn_Studio-111111?style=flat)](https://studio.shopspyn.com)
+A little code, a little design, a lot of curiosity.
+
+Building at the intersection of technology, design, and music.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-111111?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/taima-suid-7b534ab9)
+[![Email](https://img.shields.io/badge/Email-111111?style=flat&logo=gmail&logoColor=white)](mailto:taimasuid@gmail.com)
+[![Website](https://img.shields.io/badge/SPYN-111111?style=flat)](https://shopspyn.com)
 
 ---
 
 ### Currently building
 
-**[Spyn Studio](https://studio.shopspyn.com)**: a virtual record room for music lovers. Browse records, play them, send them and save what you find to Spotify or Apple Music. 
+**01 / [SPYN Studio](https://studio.shopspyn.com)**
 
-Built with Next.js, TypeScript, and the Spotify and Apple Music APIs.
+A virtual record room for music lovers. Create virtual vinyls, 
+dig through the crates, discover new music, share records, 
+and save what you love to Spotify or Apple Music.
+
+`Next.js` `TypeScript` `Spotify API` `Apple Music API`
+
+**02 / [SPYN](https://shopspyn.com)**
+
+Making music tangible through personalized vinyl records. 
+Bringing digital experiences into the physical world.
+
+`E-commerce` `Product Design` `Creative Technology`
 
 ---
 
-### Stack
+### Toolkit
 
-**Build**
+**Engineering**
 
 [![Build stack](https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,python,java,mongodb,docker,gcp,git)](https://skillicons.dev)
 
@@ -28,6 +42,6 @@ Built with Next.js, TypeScript, and the Spotify and Apple Music APIs.
 
 ---
 
-### Off-screen
+### Beyond the screen
 
-film photography & sneaker shopping
+35mm film, good music & sneaker shopping.
