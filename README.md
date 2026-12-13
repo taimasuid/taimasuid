@@ -17,7 +17,7 @@ A virtual record room for music lovers. Create virtual vinyls,
 dig through the crates, discover new music, share records, 
 and save what you love to Spotify or Apple Music.
 
-`Next.js` `TypeScript` `Spotify API` `Apple Music API` 'Railway'
+`Next.js` `TypeScript` `Spotify API` `Apple Music API` `Railway`
 
 ---
 
