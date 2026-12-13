@@ -1,6 +1,6 @@
 # Taima Suid
 
-Developer and founder. I build products where design, music, and code meet.
+Developer + Founder
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/taima-suid-7b534ab9)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:taimasuid@gmail.com)
